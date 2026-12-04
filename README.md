@@ -193,7 +193,7 @@ nextjs-google-sheets-occurrences/
 
 ### Atualizar Dados
 
-- Clique no botão **"Atualizar"** para buscar os dados mais recentes do Google Sheets
+- Clique no botão **"Atualizar"** para buscar os dados mais recentes do Google Sheets.
 
 ## 🎨 Personalização
 
